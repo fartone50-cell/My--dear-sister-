@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7e9e7">
+  <title>A Christmas Surprise ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="snowLayer" class="snow-layer" aria-hidden="true"></div>
+
+  <main class="page">
+    <section id="welcomeScreen" class="screen welcome-screen">
+      <p class="eyebrow">A little Christmas surprise</p>
+      <h1 id="welcomeTitle">Dear Sister ♡</h1>
+      <p id="welcomeText" class="intro">A tiny gift, made with love.</p>
+
+      <button id="giftButton" class="gift-button" type="button" aria-label="Tap the gift to open">
+        <span class="gift" aria-hidden="true">
+          <span class="gift-lid"><span class="bow bow-left"></span><span class="bow bow-right"></span></span>
+          <span class="gift-box"><span class="gift-ribbon"></span></span>
+        </span>
+        <span class="tap-hint">Tap the gift to open ♡</span>
+      </button>
+      <p class="small-note">A little surprise is waiting inside…</p>
+    </section>
+
+    <section id="menuScreen" class="screen menu-screen hidden">
+      
+    <div class="dance">
+        <img src="/Kobo09.gif">
+        <img src="/anime-dance.gif">
+        <img src="/Kobo09.gif">
+      </div>    
+
+      <p class="eyebrow">Merry Christmas</p>
+      <h1>Your little gifts ♡</h1>
+      <p class="intro">Choose any gift you want to open.</p>
+      <div class="gift-grid">
+        <button class="menu-gift" data-open="memories" type="button">📸<span>Memories</span></button>
+        <button class="menu-gift" data-open="places" type="button">📍<span>Location</span></button>
+        <button class="menu-gift" data-open="letter" type="button">💌<span>A letter</span></button>
+        <button class="menu-gift" data-open="quiz" type="button">❓<span>Our Memories Q&A</span></button>
+      </div>
+      <button id="musicToggle" class="music-toggle" type="button">♫ Music on</button>
+    </section>
+
+    <section id="contentScreen" class="screen content-screen hidden">
+      <button id="backButton" class="back-button" type="button">← Back to gifts</button>
+      <div id="contentArea"></div>
+    </section>
+  </main>
+
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="/7450950174370761494.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
